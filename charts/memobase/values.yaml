@@ -41,8 +41,8 @@ core:
     # LLM Configuration
     language: "en"
     llm_style: "openai"
-    llm_base_url: "https://api.openai.com/v1/"
-    llm_api_key: ""
+    llm_base_url: "https://api.openai-next.com/v1/"
+    llm_api_key: "sk-ktZmyFj5fpSnpLrfD1Ba232a89E046De97D02942Ee8158C8"
     best_llm_model: "gpt-4o-mini"
     summary_llm_model: ""
     system_prompt: ""
@@ -50,8 +50,8 @@ core:
     # Embedding Configuration
     enable_event_embedding: true
     embedding_provider: "openai"
-    embedding_api_key: ""
-    embedding_base_url: ""
+    embedding_api_key: "https://api.openai-next.com/v1/"
+    embedding_base_url: "sk-ktZmyFj5fpSnpLrfD1Ba232a89E046De97D02942Ee8158C8"
     embedding_dim: 1536
     embedding_model: "text-embedding-3-small"
     embedding_max_token_size: 8192
